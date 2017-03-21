@@ -1,5 +1,6 @@
 JÄTKAME:
 * Esialgu paika pandud teise iteratsiooni funktsionaalsuse loomine.
+* Kohtume jätkuvalt igal nädalal kokku lepitud ajal.
 
 TEEME ROHKEM:
 * Paneme kirja user storyd detailsemalt
