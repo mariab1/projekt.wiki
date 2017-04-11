@@ -10,4 +10,4 @@ Reelika koostas _task_'id user storydena, analüüsis, mis peab kindasti teises 
 
 Probleemiks osutus java ning Spring boot ning kuna meie grupp on ainult kaheliikmeline, siis otsustasime, et teeme oma projekti PHP’s, sest oleme sellega varem kokku puutunud ning see on selgem kui java.
 
-Saime tehtud oma teise iteratsiooni kuulunud taskid nii nagu alguses planeerisime, kuigi vahepeal oli probleeme githubi ja commitimisega, mis samuti võttis palju aega, et viga leida.
+Saime tehtud oma teise iteratsiooni kuulunud taskid nii nagu alguses planeerisime, kuigi vahepeal oli probleeme githubi ja commitimisega, mis samuti võttis palju aega, sest ei teadnud, milles viga on.
