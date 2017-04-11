@@ -4,7 +4,7 @@ Veebirakenduse funktsionaalsuse arendamine:
 2. Veebikülastaja saab sisse logida enda kontole.
 3. Kasutaja peab saama postitada oma profiilile infot interjööri kohta (info, mida soovib talletada)
 
-Võrreldes esimese iteratsiooniga oli nüüd _task_e rohkem, sest oli vaja detailsemalt kirjeldada, et kogu funktsionaalsus saaks paika.
+Võrreldes esimese iteratsiooniga oli nüüd _task_'e rohkem, sest oli vaja detailsemalt kirjeldada, et kogu funktsionaalsus saaks paika.
 
 Reelika koostas _task_id user storydena, analüüsis, mis peab kindasti teises iteratsioonis valmis saama ning Maria arendas funktsionaalsust, kuid mõlemad arutasime üksteisega ja tegime iga nädal koos nii taske kui ka koodi kirjutamist, et mõlemad saaksid igast asjast osa.
 
