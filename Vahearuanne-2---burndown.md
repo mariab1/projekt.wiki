@@ -13,3 +13,4 @@ Probleemiks osutus java ning Spring boot ning kuna meie grupp on ainult kaheliik
 Saime tehtud oma teise iteratsiooni kuulunud taskid nii nagu alguses planeerisime, kuigi vahepeal oli probleeme githubi ja commitimisega, mis samuti võttis palju aega, sest ei teadnud, milles viga on.
 
 
+[Burndown](https://drive.google.com/open?id=0B0B4pMC99wcsQWE1Q0M0dm0yRE0)
