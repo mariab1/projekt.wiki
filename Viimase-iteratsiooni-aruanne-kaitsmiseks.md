@@ -3,4 +3,4 @@ Viimane iteratsioon läks meie grupil kõige paremini. Jõudsime õigeks ajaks k
 
 Olulisemad muudatused olid kasutajaks registreerumise täiustamine ning tegime võimaluse kasutajal luua juurde projekte ning sellega seoses tegime dashboardi vaate ringi.
 
-Meie projektis said tehtud kõik esialgselt seatud eesmärgid ning mõned pisiasjad tulid ka juurde, milleks oli aega.
+Meie projektis said tehtud kõik esialgselt seatud eesmärgid ning tegime ühe API testi, mis kontrollis, kas uut ideed/postitust sai lisada.
